@@ -1,0 +1,16 @@
+{
+	"name": "adf-la-practice",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "722d818e-af72-4d86-a7bf-87b28339233b",
+		"tenantId": "f653ec6f-6cc8-454b-9986-34ee9726ef4a"
+	}
+}
