@@ -1,0 +1,13 @@
+{
+	"name": "AzureDatabricks1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405610046824794.14.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/713d0e0a-1740-4390-9af2-5085d0919d33/resourceGroups/rg-azure-de-practice/providers/Microsoft.Databricks/workspaces/dbw-insurance-dev",
+			"existingClusterId": "1220-193654-qthfqobf"
+		}
+	}
+}
